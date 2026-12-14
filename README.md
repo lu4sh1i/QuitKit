@@ -25,3 +25,7 @@ The script builds for the Mac's current architecture and signs the app ad hoc fo
 ## Verify a change
 
 Open two disposable apps with no unsaved work. Clear the selection, select one test app and verify the button reads **Quit 1 App**. Click it and confirm the other app stays open. Reopen QuitKit to check the saved exclusions. Right-click the menu bar icon and quit QuitKit. The second test app should remain open.
+
+## License
+
+[MIT](LICENSE) © 2026 Pavel Lupu
